@@ -65,6 +65,7 @@
           "poppler-utils"
           "ghostscript"
           "supabase-cli"
+          "tor-browser"
         ];
       };
     }
