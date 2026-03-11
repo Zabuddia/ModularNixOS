@@ -78,7 +78,7 @@
     nix-tree comma node2nix
 
     # secrets
-    ssh-to-age sops
+    ssh-to-age sops age
 
     # media
     vlc ffmpeg w_scan2
