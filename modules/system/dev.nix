@@ -62,6 +62,9 @@
     adwaita-icon-theme
     # (optional but nice)
     shared-mime-info
+
+    # Nostr
+    nak
   ];
 
   environment.variables.JAVA_HOME = pkgs.jdk.home;
