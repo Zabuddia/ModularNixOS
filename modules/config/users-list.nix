@@ -66,6 +66,7 @@
           "ghostscript"
           "supabase-cli"
           "tor-browser"
+          "bicep"
         ];
       };
     }
