@@ -20,7 +20,6 @@
 
       hm = {
         imports = [
-          ../user/librewolf.nix
           ../user/firefox.nix
           ../user/chromium.nix
           ../user/git.nix
@@ -81,7 +80,6 @@
 
       hm = {
         imports = [
-          ../user/librewolf.nix
           ../user/firefox.nix
           ../user/chromium.nix
           ../user/git.nix
@@ -132,7 +130,6 @@
 
       hm = {
         imports = [
-          ../user/librewolf.nix
           ../user/firefox.nix
           ../user/chromium.nix
           ../user/git.nix
@@ -143,6 +140,9 @@
           ../user/unstable/yt-dlp.nix
           ../user/unstable/sparrow.nix
           ../user/unstable/dolphin-emu.nix
+          ../user/bionic.nix
+          ../user/unsloth.nix
+          ../user/unstable/cursor.nix
         ];
 
         packages = [
@@ -157,6 +157,7 @@
           "gimp"
           "zoom-us"
           "telegram-desktop"
+          "google-chrome"
         ];
       };
     }
@@ -178,7 +179,6 @@
 
       hm = {
         imports = [
-          ../user/librewolf.nix
           ../user/firefox.nix
           ../user/chromium.nix
           ../user/git.nix
@@ -189,7 +189,7 @@
         ];
 
         packages = [
-          
+          "google-chrome"
         ];
       };
     }
@@ -262,7 +262,6 @@
 
       hm = {
         imports = [
-          ../user/librewolf.nix
           ../user/firefox.nix
           ../user/chromium.nix
           ../user/git.nix
@@ -309,7 +308,6 @@
 
       hm = {
         imports = [
-          ../user/librewolf.nix
           ../user/firefox.nix
           ../user/chromium.nix
           ../user/git.nix

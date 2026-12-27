@@ -37,7 +37,7 @@ import os
 import tempfile
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
-from PyPDF2 import PdfReader
+from pypdf import PdfReader
 
 import pandas as pd
 import tabula

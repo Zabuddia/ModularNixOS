@@ -16,7 +16,6 @@
 
       favorite-apps = [
         "codium.desktop"
-        "librewolf.desktop"
         "sparrow-desktop.desktop"
         "org.remmina.Remmina.desktop"
         "org.gnome.TextEditor.desktop"

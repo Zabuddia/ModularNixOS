@@ -83,7 +83,6 @@ PreloadWeight=100
 [Containments][1][Applets][3][Configuration][General]
 launchers=\
 applications:codium.desktop,\
-applications:librewolf.desktop,\
 applications:sparrow-desktop.desktop,\
 applications:org.remmina.Remmina.desktop,\
 applications:org.kde.kate.desktop,\

@@ -15,7 +15,7 @@ let
     python-dateutil pytz tzdata packaging idna six greenlet
     python-dotenv
     pandas numpy
-    pypdf2
+    pypdf
     tabula-py          # needs Java at runtime; see `path` below
     dnspython
     et-xmlfile

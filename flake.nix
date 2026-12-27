@@ -6,6 +6,7 @@
     home-manager.url = "github:nix-community/home-manager/release-25.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
+    claude-desktop.url = "github:aaddrick/claude-desktop-debian";
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, ... }:

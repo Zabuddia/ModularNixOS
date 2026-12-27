@@ -6,24 +6,11 @@
 
     # The defaults GNOME should use:
     defaultApplications = {
-      # Browser + URL schemes
-      "text/html"               = [ "librewolf.desktop" ];
-      "application/xhtml+xml"   = [ "librewolf.desktop" ];
-      "application/x-www-browser" = [ "librewolf.desktop" ];
-      "x-scheme-handler/http"   = [ "librewolf.desktop" ];
-      "x-scheme-handler/https"  = [ "librewolf.desktop" ];
-      "x-scheme-handler/about"  = [ "librewolf.desktop" ];
-      "x-scheme-handler/unknown"= [ "librewolf.desktop" ];
-      "x-scheme-handler/ftp"    = [ "librewolf.desktop" ];
-
       # Mail links
       "x-scheme-handler/mailto" = [ "org.gnome.Geary.desktop" ];
 
       # File manager
       "inode/directory"         = [ "org.gnome.Nautilus.desktop" ];
-
-      # PDF
-      "application/pdf"         = [ "librewolf.desktop" ];
 
       # Images (GNOME 45+ image viewer is Loupe)
       "image/jpeg"              = [ "org.gnome.Loupe.desktop" ];
@@ -89,7 +76,6 @@
       favorite-apps = [
         "codium.desktop"
         "bluebubbles.desktop"
-        "librewolf.desktop"
         "sparrow-desktop.desktop"
         "org.remmina.Remmina.desktop"
         "org.gnome.TextEditor.desktop"

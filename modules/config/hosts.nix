@@ -250,6 +250,7 @@
         ../system/podman.nix
         ../system/uxplay.nix
         ../hardware/all-firmware.nix
+        ../system/claude-desktop.nix
       ];
       systemPackages = [ ];
     }
