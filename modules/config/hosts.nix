@@ -48,6 +48,7 @@
         ../system/droidcam.nix
         ../system/podman.nix
         ../system/uxplay.nix
+        ../system/wireguard.nix
         ../hardware/bluetooth.nix
         ../hardware/hp-printer.nix
         ../hardware/all-firmware.nix
@@ -114,13 +115,13 @@
       system = "x86_64-linux";
       timezone = "America/New_York";
       desktop = "gnome";
-      staticIp = {
-        iface = "wlp7s0";
-        address = "192.168.254.70";
-        prefix = 24;
-        gateway = "192.168.254.254";
-        ignoreIpv6 = true;
-      };
+      # staticIp = {
+      #   iface = "wlp7s0";
+      #   address = "192.168.254.70";
+      #   prefix = 24;
+      #   gateway = "192.168.254.254";
+      #   ignoreIpv6 = true;
+      # };
       services = [
         { name = "dashboard"; port = 3010; expose = "caddy-wan"; scheme = "https"; host = "www.fifefin.com"; }
         { name = "gitea"; port = 3011; expose = "caddy-wan"; scheme = "https"; host = "git.fifefin.com"; }
@@ -138,7 +139,10 @@
         { name = "tvheadend"; port = 3023; expose = "caddy-wan"; scheme = "https"; host = "tvheadend.fifefin.com"; }
         { name = "searxng"; port = 3024; expose = "caddy-wan"; scheme = "https"; host = "search.fifefin.com"; }
         { name = "minimalism"; port = 3025; expose = "caddy-wan"; scheme = "https"; host = "minimalism.fifefin.com"; }
-        { name = "specter"; port = 3026; expose = "tailscale"; scheme = "https"; domain = "nixos-home.tailbb2802.ts.net"; }
+        { name = "specter"; port = 3026; expose = "caddy-wan"; scheme = "https"; host = "specter.fifefin.com"; }
+        { name = "salvation"; port = 3027; expose = "caddy-wan"; scheme = "https"; host = "salvation.fifefin.com"; }
+        { name = "invoice"; port = 3028; expose = "caddy-wan"; scheme = "https"; host = "invoice.fifefin.com"; }
+        { name = "vikunja"; port = 3029; expose = "caddy-wan"; scheme = "https"; host = "vikunja.fifefin.com"; }
         # I can't figure out how to change the jellyfin port so it is 8096
         { name = "jellyfin"; port = 8096; expose = "caddy-wan"; scheme = "https"; host = "jellyfin.fifefin.com"; }
         # { name = "dashboard"; port = 3000; expose = "tailscale"; scheme = "https"; domain = "nixos-home.tailbb2802.ts.net"; }
@@ -195,7 +199,7 @@
         # ../system/m3u-tuner.nix
 	      ../system/auto-login.nix
         ../system/always-on.nix
-        ../system/static-ip.nix
+        # ../system/static-ip.nix
         ../hardware/bluetooth.nix
         ../hardware/vulkan.nix
         ../hardware/all-firmware.nix
@@ -211,7 +215,7 @@
       desktop = "headless";
       services = [ ];
       llms = [
-        { name = "gpt-oss-cline"; model = "gpt-oss-20b"; port = 8000; ctxSize = 24576; device = 0; useClineGrammar = true; }
+        { name = "gpt-oss-cline"; model = "gpt-oss-20b"; port = 8000; ctxSize = 131072; device = 0; useClineGrammar = true; }
         { name = "qwen3"; model = "qwen3-14b"; port = 8001; ctxSize = 16384; chatTemplate = "chatml"; device = 1; }
         { name = "qwen2.5-coder"; model = "qwen2.5-coder-7b"; port = 8002; ctxSize = 8192; chatTemplate = "chatml"; device = "2"; }
         { name = "nomic-embed"; model = "nomic-embed-v2-moe"; port = 8003; device = "3"; }
@@ -271,6 +275,7 @@
         ../system/sunshine.nix
         ../system/podman.nix
         ../hardware/bluetooth.nix
+        ../hardware/mt7922.nix
         ../hardware/all-firmware.nix
       ];
       systemPackages = [ ];
@@ -282,6 +287,7 @@
       desktop = "xfce";
       services = [
         { name = "btc-rpc-explorer"; port = 3002; expose = "tailscale"; scheme = "https"; domain = "alan-node.tailbb2802.ts.net"; }
+        { name = "mempool"; port = 3003; expose = "tailscale"; scheme = "https"; domain = "alan-node.tailbb2802.ts.net"; }
       ];
       modules = [
         ../../hosts/alan-node-hardware.nix

@@ -59,6 +59,13 @@
           "marktext"
           "pandoc"
           "handbrake"
+          "tigervnc"
+          "inkscape"
+          "poppler-utils"
+          "ghostscript"
+          "supabase-cli"
+          "tor-browser"
+          "bicep"
         ];
       };
     }
@@ -270,6 +277,7 @@
           ../user/distrobox.nix
           ../user/kodi.nix
           ../user/unstable/yt-dlp.nix
+          ../user/unstable/dolphin-emu.nix
         ];
 
         packages = [
@@ -287,6 +295,7 @@
           "marktext"
           "pandoc"
           "handbrake"
+          "obs-studio"
         ];
       };
     }
